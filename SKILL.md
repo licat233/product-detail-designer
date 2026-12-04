@@ -254,6 +254,18 @@ Use exact user-provided wording for model numbers, measurements, units, ratings,
 
 When copy is not supplied, write concise, specific, buyer-oriented copy based on confirmed facts and clearly supportable observations. Avoid generic superlatives and exaggerated advertising language.
 
+### Customer-centric marketing narrative
+
+Build the page around the buyer's reason for choosing the product, not a list of features or the manufacturer's desire to sell it. A basic need can lead to different requirements in different use environments.
+
+- Identify the customer's task, problem, actual use scenario, and purchase decision.
+- Connect each relevant, verified product feature to a practical benefit in that scenario. Explain why the feature matters; do not merely relabel a specification as a benefit.
+- For related variants, distinguish the intended applications and selection conditions rather than repeating the same copy with different dimensions or model identifiers.
+- Use concrete buyer language, realistic application scenes, and diagrams or comparisons when they make the decision easier. Do not invent a customer story, use case, technical claim, or product capability.
+- Prioritize the product's purpose and customer value in the opening. Organize supporting features, selection guidance, and specifications around the buyer journey. Keep necessary technical qualifications concise and place them where useful, rather than turning the page into an internal audit report.
+
+Apply these principles within the existing page design and requested deliverables; no extra planning artifact, approval stage, or mandatory section count is required.
+
 ## Visual design
 
 Create a coherent commercial design system that serves the product and the intended market.
